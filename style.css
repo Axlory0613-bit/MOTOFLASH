@@ -1,0 +1,584 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --azul: #087cff;
+    --azul-oscuro: #101d35;
+    --negro: #080d18;
+    --blanco: #ffffff;
+    --gris: #bdc8d9;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--negro);
+    color: var(--blanco);
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    background: var(--negro);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #1c2b43;
+}
+
+.logo {
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--azul);
+}
+
+.navbar {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--azul);
+}
+
+/* PORTADA */
+
+.hero {
+    min-height: 550px;
+    padding: 65px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: linear-gradient(120deg, #080d18, #112747);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.subtitle {
+    color: var(--azul);
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--azul);
+}
+
+.hero-content > p:not(.subtitle) {
+    color: var(--gris);
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--azul);
+    color: white;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0056b8;
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    max-height: 390px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px #00000080;
+}
+
+/* SECCIONES GENERALES */
+
+.section {
+    padding: 85px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title p {
+    color: var(--azul);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-title h2 {
+    font-size: 34px;
+    margin-top: 8px;
+}
+
+/* CONÓCENOS */
+
+.about {
+    background: #0c1423;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+}
+
+.about-box {
+    width: 100%;
+    background: #142642;
+    border-left: 4px solid var(--azul);
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.about-highlight {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 15px;
+}
+
+.about-highlight span {
+    color: var(--azul);
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.about-highlight img {
+    width: 120px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid var(--azul);
+}
+
+.about-content h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: var(--gris);
+    margin-bottom: 15px;
+}
+
+.about-description {
+    width: 100%;
+    padding: 10px 0;
+}
+
+/* ESTILOS DE MOTOCICLETAS */
+
+.styles-motos {
+    background: #101d35;
+}
+
+.style-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.style-card {
+    background: #080d18;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #203450;
+    transition: 0.3s;
+}
+
+.style-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--azul);
+}
+
+.style-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.style-info {
+    padding: 22px;
+}
+
+.style-info h3 {
+    margin-bottom: 10px;
+    color: white;
+}
+
+.style-info p {
+    color: var(--gris);
+    font-size: 14px;
+}
+
+/* MOTOCICLETAS DESTACADAS */
+
+.motorcycles {
+    background: #080d18;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background: #111e32;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    border: 1px solid #203450;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: var(--azul);
+}
+
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: var(--gris);
+    margin-bottom: 18px;
+}
+
+.card-content a {
+    color: var(--azul);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CARACTERÍSTICAS */
+
+.features {
+    background: #101d35;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.feature {
+    background: #172944;
+    padding: 25px;
+    border-radius: 8px;
+    border-bottom: 3px solid var(--azul);
+}
+
+.feature span,
+.accessory span {
+    color: var(--azul);
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.feature h3,
+.accessory h3 {
+    margin: 12px 0;
+}
+
+.feature p,
+.accessory p {
+    color: var(--gris);
+    font-size: 14px;
+}
+
+/* ACCESORIOS */
+
+.accessories {
+    background: #080d18;
+}
+
+.accessory-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.accessory {
+    padding: 25px;
+    background: #111e32;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.accessory:hover {
+    background: #172944;
+    transform: translateY(-5px);
+}
+
+/* INVITACIÓN */
+
+.choose {
+    padding: 90px 8%;
+    background: linear-gradient(120deg, #10284a, #080d18);
+    text-align: center;
+}
+
+.choose-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.choose h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.choose-content > p:not(.subtitle) {
+    color: var(--gris);
+    margin-bottom: 25px;
+}
+
+/* CONTACTO */
+
+.contact {
+    text-align: center;
+    background: #0c1423;
+}
+
+.contact > p {
+    color: var(--gris);
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+/* PIE DE PÁGINA */
+
+.footer {
+    background: #050912;
+    padding: 35px 8%;
+    text-align: center;
+    border-top: 1px solid #1c2b43;
+}
+
+.footer p {
+    color: #9eacc0;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* ADAPTACIÓN A TABLET */
+
+@media (max-width: 900px) {
+    .header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content > p:not(.subtitle) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .feature-grid,
+    .accessory-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 550px) {
+    .cards,
+    .feature-grid,
+    .accessory-grid,
+    .style-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2 {
+        font-size: 27px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .about-box {
+        padding: 20px;
+    }
+        }
+
+.conocenos {
+    padding: 80px 8%;
+    background: #0b1426;
+    position: relative;
+    overflow: hidden;
+}
+
+.conocenos-titulo {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.conocenos-titulo span {
+    color: #08aaff;
+    letter-spacing: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.conocenos-titulo h1 {
+    font-size: 42px;
+    color: #ffffff;
+    margin-top: 15px;
+}
+
+.conocenos-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.conocenos-texto {
+    flex: 1;
+}
+
+.conocenos-texto h2 {
+    font-size: 30px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.conocenos-texto p {
+    color: #cbd5e1;
+    font-size: 16px;
+    margin-bottom: 18px;
+    line-height: 1.8;
+}
+
+.conocenos-imagen {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.conocenos-imagen img {
+    width: 100%;
+    max-width: 500px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid #08aaff;
+    box-shadow: 0 0 25px rgba(8, 170, 255, 0.20);
+    transition: transform 0.4s ease;
+}
+
+.conocenos-imagen img:hover {
+    transform: scale(1.03);
+}
+
+/* =========================
+   ADAPTACION A CELULARES
+========================= */
+
+@media (max-width: 768px) {
+
+    .conocenos {
+        padding: 60px 6%;
+    }
+
+    .conocenos-titulo {
+        margin-bottom: 35px;
+    }
+
+    .conocenos-titulo h1 {
+        font-size: 30px;
+    }
+
+    .conocenos-contenido {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .conocenos-texto h2 {
+        font-size: 25px;
+    }
+
+    .conocenos-texto p {
+        font-size: 15px;
+    }
+
+    .conocenos-imagen img {
+        height: 250px;
+    }
+}
